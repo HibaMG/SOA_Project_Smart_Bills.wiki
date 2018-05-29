@@ -10,3 +10,10 @@ Android_Client/smartBilling2/app
 * related to payment process we have two services, they are SOAP web services, we built them using WCF framework using ASP.NET
 1. PayBills_WS web service: it's used for pay (you can use it for example for water or electric)
 1. General_WCF_Service_For_Testing : it's a general web service that take two bool input parameters, we used it on JOpera as a simulation service for bank service on payment process.
+
+* related to JOpera files, for both two processes they are all reserved on this folder: JOpera Files
+1. for details process the OML file is here: smartBillingSystem.oml
+1. the log text file for testing the app on JOpera server: GerBillsService.txt
+1. for payment process the OML file: PayBills_WSDL.xml.oml
+1. the log text file for testing the process: GerBillsService.txt
+1. the WSDL files: SOA_Project_Smart_Bills/JOpera Files/WSDL files/ 
