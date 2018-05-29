@@ -4,12 +4,13 @@ in this project we have 2 processes in jopera: get bills details and pay bills, 
 1. Get All Bill Service/AllBillsService2: this service should retrieve all bills details( in our case electric and water)
 1. electricBill_service : it retrieve only electric bills details
 1. waterBill_service: it retrieve only water bills details
- we also built a client app to test these electric and water APIs, the app is Anroid app:
+* we also built a client app to test these electric and water APIs, the app is Anroid app:
 Android_Client/smartBilling2/app	
 
 * related to payment process we have two services, they are SOAP web services, we built them using WCF framework using ASP.NET
 1. PayBills_WS web service: it's used for pay (you can use it for example for water or electric)
 1. General_WCF_Service_For_Testing : it's a general web service that take two bool input parameters, we used it on JOpera as a simulation service for bank service on payment process.
+* we also built a desktop client app for testing both SOAP services: Desktop_Client
 
 * related to JOpera files, for both two processes they are all reserved on this folder: JOpera Files
 1. for details process the OML file is here: smartBillingSystem.oml
@@ -17,3 +18,8 @@ Android_Client/smartBilling2/app
 1. for payment process the OML file: PayBills_WSDL.xml.oml
 1. the log text file for testing the process: GerBillsService.txt
 1. the WSDL files: SOA_Project_Smart_Bills/JOpera Files/WSDL files/ 
+
+* we recorded different videos for our work:
+- JOpera payment process: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
+- Desktop Client Testing: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
+- Android Client App: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
