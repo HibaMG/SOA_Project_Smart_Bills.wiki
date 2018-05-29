@@ -7,6 +7,6 @@ in this project we have 2 processes in jopera: get bills details and pay bills, 
  we also built a client app to test these electric and water APIs, the app is Anroid app:
 Android_Client/smartBilling2/app	
 
-related to payment process we have two services, they are SOAP web services, we built them using WCF framework using ASP.NET
+* related to payment process we have two services, they are SOAP web services, we built them using WCF framework using ASP.NET
 1. PayBills_WS web service: it's used for pay (you can use it for example for water or electric)
 1. General_WCF_Service_For_Testing : it's a general web service that take two bool input parameters, we used it on JOpera as a simulation service for bank service on payment process.
