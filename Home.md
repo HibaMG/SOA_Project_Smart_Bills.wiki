@@ -20,6 +20,6 @@ Android_Client/smartBilling2/app
 1. the WSDL files: SOA_Project_Smart_Bills/JOpera Files/WSDL files/ 
 
 * we recorded different videos for our work:
-- JOpera payment process: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
-- Desktop Client Testing: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
-- Android Client App: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
+1. JOpera payment process: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
+1. Desktop Client Testing: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
+1. Android Client App: https://drive.google.com/drive/u/0/folders/1wwrw3A-H7Tv5l6yGlAsg8WKbQzvIbu7_
