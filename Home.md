@@ -4,8 +4,7 @@ in this project we have 2 processes in jopera: get bills details and pay bills, 
 1- Get All Bill Service/AllBillsService2: this service should retrieve all bills details( in our case electric and water)
 2- electricBill_service : it retrieve only electric bills details
 3- waterBill_service: it retrieve only water bills details
-
-- we also built a client app to test these electric and water APIs, the app is Anroid app:
+ we also built a client app to test these electric and water APIs, the app is Anroid app:
 Android_Client/smartBilling2/app	
 
 related to other two services, they are SOAP web services, we built them using WCF framework using ASP.NET
